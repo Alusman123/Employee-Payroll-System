@@ -74,3 +74,13 @@ public static void main(String[] args) {
 Scanner input = new Scanner(System.in);
 System.out.println(" EMPLOYEE PAYROLL SYSTEM");
 // Company Information
+
+System.out.print("Enter Company Name: ");
+String companyName = input.nextLine();
+System.out.print("Enter Pay Period: ");
+String payPeriod = input.nextLine();
+
+System.out.print("Enter Total Employees: ");
+int total = input.nextInt();
+
+Employee[] employees = new Employee[total];
