@@ -21,3 +21,18 @@ this.daysWorked = days;
 employeeCount++;
 
 }
+
+public String getEmployeeName() {
+return employeeName;
+}
+public double getRatePerHour() {
+return ratePerHour;
+}
+public double getTotalHours() {
+return totalHours;
+}
+public int getDaysWorked() {
+return daysWorked;
+}
+
+public abstract double calculateGrossIncome();
