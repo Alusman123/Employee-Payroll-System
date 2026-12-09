@@ -99,6 +99,22 @@ int days = input.nextInt();
 System.out.println("\nSelect Employee Type:");
 System.out.println("1. Full-Time Employee");
 System.out.println("2. Part-Time Employee");
+System.out.print("Enter Choice: ");
+int choice = input.nextInt();
+if (choice == 1) {
+employees[i] = new FullTimeEmployee(
+name, rate, hours, days
+);
+} else if (choice == 2) {
+employees[i] = new PartTimeEmployee(
+name, rate, hours, days
+);
+} else {
+System.out.println("Invalid Choice!");
+i--;
+continue;
+}
+}
 
 
 
