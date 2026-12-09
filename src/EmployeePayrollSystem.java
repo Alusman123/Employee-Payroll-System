@@ -36,3 +36,29 @@ return daysWorked;
 }
 
 public abstract double calculateGrossIncome();
+
+public void displayInfo() {
+System.out.println("Employee Name: " + employeeName);
+System.out.println("Rate Per Hour: " + ratePerHour);
+System.out.println("Total Hours: " + totalHours);
+System.out.println("Days Worked: " + daysWorked);
+}
+}
+
+class FullTimeEmployee extends Employee {
+public FullTimeEmployee(String name, double rate,
+double hours, int days) {
+super(name, rate, hours, days);
+}
+
+@Override
+public double calculateGrossIncome() {
+return getRatePerHour() * getTotalHours();
+}
+}
+
+class PartTimeEmployee extends Employee {
+public PartTimeEmployee(String name, double rate,
+double hours, int days) {
+super(name, rate, hours, days);
+}
