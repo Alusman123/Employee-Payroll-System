@@ -115,6 +115,32 @@ i--;
 continue;
 }
 }
+double totalGrossIncome = 0;
+System.out.println(" PAYROLL REPORT");
+System.out.println("Company Name: " + companyName);
+System.out.println("Pay Period: " + payPeriod);
+for (int i = 0; i < total; i++) {
+System.out.println("\nEmployee No. " + (i + 1));
+System.out.println("----------------------------------");
+employees[i].displayInfo();
 
+double grossIncome =
+employees[i].calculateGrossIncome();
+System.out.printf("Gross Income: %.2f%n",
+grossIncome);
+totalGrossIncome += grossIncome;
+}
+
+System.out.println(" PAYROLL SUMMARY");
+System.out.println("Company Name: " + companyName);
+System.out.println("Pay Period: " + payPeriod);
+System.out.println("Total Employees: "
++ Employee.employeeCount);
+System.out.printf("Total Gross Income: %.2f%n",
+totalGrossIncome);
+System.out.println(" END OF PAYROLL REPORT");
+input.close();
+}
+}
 
 
