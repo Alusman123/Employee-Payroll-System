@@ -62,3 +62,15 @@ public PartTimeEmployee(String name, double rate,
 double hours, int days) {
 super(name, rate, hours, days);
 }
+
+@Override
+public double calculateGrossIncome() {
+return getRatePerHour() * getTotalHours();
+}
+}
+
+public class EmployeePayrollSystem {
+public static void main(String[] args) {
+Scanner input = new Scanner(System.in);
+System.out.println(" EMPLOYEE PAYROLL SYSTEM");
+// Company Information
