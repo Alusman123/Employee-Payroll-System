@@ -84,3 +84,21 @@ System.out.print("Enter Total Employees: ");
 int total = input.nextInt();
 
 Employee[] employees = new Employee[total];
+
+for (int i = 0; i < total; i++) {
+input.nextLine();
+System.out.println("\nEmployee " + (i + 1));
+System.out.print("Enter Employee Name: ");
+String name = input.nextLine();
+System.out.print("Enter Rate Per Hour: ");
+double rate = input.nextDouble();
+System.out.print("Enter Total Hours: ");
+double hours = input.nextDouble();
+System.out.print("Enter Days Worked: ");
+int days = input.nextInt();
+System.out.println("\nSelect Employee Type:");
+System.out.println("1. Full-Time Employee");
+System.out.println("2. Part-Time Employee");
+
+
+
